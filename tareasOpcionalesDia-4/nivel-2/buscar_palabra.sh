@@ -7,7 +7,7 @@ archivo="$1"
 palabra="$2"
 
 verificar_elemento(){
-	if [ -z "$1" ] || [ -z "$2" ]; then
+	if [ -z "$archivo" ] || [ -z "$palabra" ]; then
 	  echo "Falta el primer o el segundo argumento"
 	  exit 1
 	fi
