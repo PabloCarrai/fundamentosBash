@@ -1,0 +1,3 @@
+[2026-12-26 10:21:36] [WARN] El usuario 'ed' ya existe. Operación cancelada.
+[2026-12-26 10:22:13] [ERROR] Las contraseñas no coinciden para el usuario 'manuela'.
+[2026-12-26 10:22:30] [INFO] Usuario 'manuela' creado exitosamente por 'ed'.
